@@ -18,16 +18,6 @@
     "added_at": "2026-07-15T16:25:53"
   },
   {
-    "id": "20070347",
-    "title": "FocusFlow: Productivity Chrome Extension",
-    "bullets": [
-      "Blocked over 500 distracting websites to maintain user focus",
-      "Implemented simple yet effective whitelist/blacklist system for tailored blocking",
-      "Integrated Pomodoro timer for optimized work sessions with regular breaks"
-    ],
-    "added_at": "2026-07-15T16:33:59"
-  },
-  {
     "id": "e3e0c28c",
     "title": "Automated Deployment Pipeline Optimization",
     "bullets": [
