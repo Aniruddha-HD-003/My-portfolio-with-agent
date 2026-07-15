@@ -51,17 +51,7 @@
         <h2 class="text-2xl font-bold mb-8 border-l-4 border-indigo-500 pl-4">Projects</h2>
 
         <div class="grid md:grid-cols-2 gap-6" id="project-grid">
-                  <!-- PROJECT_START:20070347 -->
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 card-hover">
-        <h3 class="text-xl font-bold mb-3">FocusFlow: Productivity Chrome Extension</h3>
-        <ul class="space-y-2 text-slate-300 text-sm">
-          <li class="flex gap-2"><span class="text-indigo-400">▸</span><span>Blocked over 500 distracting websites to maintain user focus</span></li>
-          <li class="flex gap-2"><span class="text-indigo-400">▸</span><span>Implemented simple yet effective whitelist/blacklist system for tailored blocking</span></li>
-          <li class="flex gap-2"><span class="text-indigo-400">▸</span><span>Integrated Pomodoro timer for optimized work sessions with regular breaks</span></li>
-        </ul>
-      </div>
-      <!-- PROJECT_END:20070347 -->
-            
+
             <!-- PROJECT_START:e3e0c28c -->
       <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 card-hover">
         <h3 class="text-xl font-bold mb-3">Automated Deployment Pipeline Optimization</h3>

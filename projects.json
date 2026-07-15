@@ -1,23 +1,5 @@
 [
   {
-    "title": "Automated Job Postings Scraper and Resume Matching System",
-    "bullets": [
-      "Scrapes Indeed and LinkedIn job postings daily, applying NLP model for skill tagging and salary range estimation",
-      "Stores data in PostgreSQL database, enabling personalized resume matching via Slack notifications",
-      "Streamlit dashboard provides interactive browsing of historical listings"
-    ],
-    "added_at": "2026-07-15T16:23:30"
-  },
-  {
-    "title": "FastAPI-Based API Gateway Reduces Latency by 75% and Streamlines Authentication",
-    "bullets": [
-      "Rewrote authentication layer using FastAPI + JWT, eliminating Flask monolith's security vulnerabilities",
-      "Implemented rate limiting per API key with Redis backend, preventing abuse and denial-of-service attacks",
-      "Migrated 12 microservices to use the new gateway, resulting in a 75% reduction in average request latency"
-    ],
-    "added_at": "2026-07-15T16:25:53"
-  },
-  {
     "id": "e3e0c28c",
     "title": "Automated Deployment Pipeline Optimization",
     "bullets": [
@@ -26,5 +8,15 @@
       "Implemented automatic testing on PRs, enhancing code quality and security"
     ],
     "added_at": "2026-07-15T16:37:09"
+  },
+  {
+    "id": "62c3f7a4",
+    "title": "FastAPI-Based API Gateway Improves Microservice Performance and Security",
+    "bullets": [
+      "Implemented FastAPI + JWT for rewritten auth layer, reducing latency by 73%",
+      "Enforced rate limiting per API key using Redis, preventing abuse and denial-of-service attacks",
+      "Migrated 12 microservices to new gateway, resulting in average request latency of under 80ms"
+    ],
+    "added_at": "2026-07-15T16:55:40"
   }
 ]
