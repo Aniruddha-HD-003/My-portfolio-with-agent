@@ -7,5 +7,14 @@
       "Streamlit dashboard provides interactive browsing of historical listings"
     ],
     "added_at": "2026-07-15T16:23:30"
+  },
+  {
+    "title": "FastAPI-Based API Gateway Reduces Latency by 75% and Streamlines Authentication",
+    "bullets": [
+      "Rewrote authentication layer using FastAPI + JWT, eliminating Flask monolith's security vulnerabilities",
+      "Implemented rate limiting per API key with Redis backend, preventing abuse and denial-of-service attacks",
+      "Migrated 12 microservices to use the new gateway, resulting in a 75% reduction in average request latency"
+    ],
+    "added_at": "2026-07-15T16:25:53"
   }
 ]
