@@ -71,6 +71,16 @@
         </ul>
       </div>
       <!-- PROJECT_END:b3b751b6 -->
+            <!-- PROJECT_START:e3e0c28c -->
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 card-hover">
+        <h3 class="text-xl font-bold mb-3">Automated Deployment Pipeline Optimization</h3>
+        <ul class="space-y-2 text-slate-300 text-sm">
+          <li class="flex gap-2"><span class="text-indigo-400">▸</span><span>Migrated entire deployment pipeline from Jenkins to GitHub Actions, reducing manual oversight and increasing automation.</span></li>
+          <li class="flex gap-2"><span class="text-indigo-400">▸</span><span>Dockerized all 6 services, streamlining deployment efficiency by ~30%.</span></li>
+          <li class="flex gap-2"><span class="text-indigo-400">▸</span><span>Implemented automatic testing on PRs, enhancing code quality and security</span></li>
+        </ul>
+      </div>
+      <!-- PROJECT_END:e3e0c28c -->
       <!-- PROJECTS_HOLDER -->
         </div>
     </main>

@@ -28,16 +28,6 @@
     "added_at": "2026-07-15T16:33:59"
   },
   {
-    "id": "b3b751b6",
-    "title": "Predictive Churn Model for Subscription App",
-    "bullets": [
-      "Improved churn prediction accuracy by 27% compared to logistic regression baseline",
-      "Achieved 87% recall on the churn class, enabling data-driven retention strategies",
-      "Deployed behind a Flask endpoint for real-time at-risk user identification and automated retention emails"
-    ],
-    "added_at": "2026-07-15T16:36:39"
-  },
-  {
     "id": "e3e0c28c",
     "title": "Automated Deployment Pipeline Optimization",
     "bullets": [
