@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .card-hover {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-slate-100">
+
+    <!-- NAV -->
+    <nav class="border-b border-slate-800 sticky top-0 bg-slate-950/80 backdrop-blur z-10">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-lg font-bold tracking-tight">Your Name</span>
+            <div class="space-x-6 text-sm text-slate-400">
+                <a href="#projects" class="hover:text-white transition">Projects</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="max-w-6xl mx-auto px-6 pt-20 pb-16">
+        <p class="text-indigo-400 font-medium mb-3">Software / AI Engineer</p>
+        <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">Building practical, production-grade
+            software.</h1>
+        <p class="text-slate-400 max-w-2xl">A running log of projects — updated automatically by my local AI portfolio
+            agent.</p>
+    </header>
+
+    <!-- PROJECTS -->
+    <main id="projects" class="max-w-6xl mx-auto px-6 pb-24">
+        <h2 class="text-2xl font-bold mb-8 border-l-4 border-indigo-500 pl-4">Projects</h2>
+
+        <div class="grid md:grid-cols-2 gap-6" id="project-grid">
+            <!-- PROJECTS_HOLDER -->
+        </div>
+    </main>
+
+    <footer id="contact" class="border-t border-slate-800 py-10">
+        <div class="max-w-6xl mx-auto px-6 text-slate-500 text-sm flex justify-between">
+            <span>&copy; 2026 Your Name</span>
+            <span>Generated & maintained by Portfolio Agent</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>

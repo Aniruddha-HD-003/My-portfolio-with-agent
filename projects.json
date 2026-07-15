@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Automated Job Postings Scraper and Resume Matching System",
+    "bullets": [
+      "Scrapes Indeed and LinkedIn job postings daily, applying NLP model for skill tagging and salary range estimation",
+      "Stores data in PostgreSQL database, enabling personalized resume matching via Slack notifications",
+      "Streamlit dashboard provides interactive browsing of historical listings"
+    ],
+    "added_at": "2026-07-15T16:23:30"
+  }
+]
