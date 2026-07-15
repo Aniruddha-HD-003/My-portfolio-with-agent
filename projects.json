@@ -16,5 +16,15 @@
       "Migrated 12 microservices to use the new gateway, resulting in a 75% reduction in average request latency"
     ],
     "added_at": "2026-07-15T16:25:53"
+  },
+  {
+    "id": "20070347",
+    "title": "FocusFlow: Productivity Chrome Extension",
+    "bullets": [
+      "Blocked over 500 distracting websites to maintain user focus",
+      "Implemented simple yet effective whitelist/blacklist system for tailored blocking",
+      "Integrated Pomodoro timer for optimized work sessions with regular breaks"
+    ],
+    "added_at": "2026-07-15T16:33:59"
   }
 ]
