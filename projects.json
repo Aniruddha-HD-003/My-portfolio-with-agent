@@ -18,5 +18,15 @@
       "Migrated 12 microservices to new gateway, resulting in average request latency of under 80ms"
     ],
     "added_at": "2026-07-15T16:55:40"
+  },
+  {
+    "id": "7b624004",
+    "title": "Automated Deployment Pipeline Optimization",
+    "bullets": [
+      "Migrated entire deployment pipeline from Jenkins to GitHub Actions, reducing manual oversight time from 40 minutes to 7 minutes.",
+      "Dockerized all 6 services, enabling faster and more efficient deployments.",
+      "Implemented automatic testing on Pull Requests, enhancing code quality and security"
+    ],
+    "added_at": "2026-07-15T17:05:46"
   }
 ]
